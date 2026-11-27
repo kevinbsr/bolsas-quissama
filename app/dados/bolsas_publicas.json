@@ -1,7 +1,7 @@
 {
   "fonte": "Portal da Transparência de Quissamã",
   "url": "https://webapp1-quissama.cidade360.cloud/pronimtb/index.asp?acao=3&item=11",
-  "data_atualizacao": "18/11/2026 20:02",
+  "data_atualizacao": "27/11/2026 18:23",
   "alunos": [
     {
       "nome": "AMANDA LIMA CRUZ",
@@ -11,6 +11,24 @@
       "percentual": "80",
       "valor_mensal": "R$ 1.327,90",
       "mensalidades": [
+        {
+          "empenho": "6133",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 1298.37,
+          "liquidado": 1298.37,
+          "pago": 0.0,
+          "a_pagar": 1298.37,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "25/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIO - DIREITO. CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
         {
           "empenho": "4347",
           "ano": "2026",
@@ -590,11 +608,11 @@
         }
       ],
       "resumo": {
-        "qtd": 32,
-        "empenhado": 38181.49,
-        "liquidado": 38181.49,
+        "qtd": 33,
+        "empenhado": 39479.86,
+        "liquidado": 39479.86,
         "pago": 31962.0,
-        "a_pagar": 6219.49
+        "a_pagar": 7517.86
       }
     },
     {
@@ -1110,6 +1128,29 @@
       "percentual": "70",
       "valor_mensal": "R$ 1.789,72",
       "mensalidades": [
+        {
+          "empenho": "6104",
+          "ano": "2026",
+          "mes_referencia": "",
+          "meses": [
+            "2025-07",
+            "2025-08",
+            "2025-09",
+            "2025-10",
+            "2025-11",
+            "2025-12"
+          ],
+          "tipo": "conjunto",
+          "parcela": null,
+          "empenhado": 1452.89,
+          "liquidado": 1452.89,
+          "pago": 0.0,
+          "a_pagar": 1452.89,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "26/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ODONTOLOGIA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO A DEVOLUÇÃO DE DIFERENÇA DE VALOR - Mensalidade dos meses de JULHO A DEZEMBRO de 2025."
+        },
         {
           "empenho": "4543",
           "ano": "2026",
@@ -1706,11 +1747,11 @@
         }
       ],
       "resumo": {
-        "qtd": 33,
-        "empenhado": 54981.21,
-        "liquidado": 53201.39,
+        "qtd": 34,
+        "empenhado": 56434.1,
+        "liquidado": 54654.28,
         "pago": 46082.11,
-        "a_pagar": 7119.28
+        "a_pagar": 8572.17
       }
     },
     {
@@ -2874,6 +2915,24 @@
       "valor_mensal": "R$ 580,07",
       "mensalidades": [
         {
+          "empenho": "6109",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 626.48,
+          "liquidado": 626.48,
+          "pago": 0.0,
+          "a_pagar": 626.48,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ODONTOLOGIA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4425",
           "ano": "2026",
           "mes_referencia": "2026-05",
@@ -3453,11 +3512,11 @@
         }
       ],
       "resumo": {
-        "qtd": 32,
-        "empenhado": 20043.03,
-        "liquidado": 20043.03,
+        "qtd": 33,
+        "empenhado": 20669.51,
+        "liquidado": 20669.51,
         "pago": 15670.36,
-        "a_pagar": 4372.67
+        "a_pagar": 4999.15
       }
     },
     {
@@ -3468,6 +3527,42 @@
       "percentual": "90",
       "valor_mensal": "R$ 2.034,08",
       "mensalidades": [
+        {
+          "empenho": "6100",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 2034.08,
+          "liquidado": 2034.08,
+          "pago": 0.0,
+          "a_pagar": 2034.08,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ODONTOLOGIA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
+          "empenho": "6098",
+          "ano": "2026",
+          "mes_referencia": "2026-08",
+          "meses": [
+            "2026-08"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 2034.08,
+          "liquidado": 2034.08,
+          "pago": 0.0,
+          "a_pagar": 2034.08,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ODONTOLOGIA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE AGOSTO DE 2026."
+        },
         {
           "empenho": "3918",
           "ano": "2026",
@@ -4033,11 +4128,11 @@
         }
       ],
       "resumo": {
-        "qtd": 31,
-        "empenhado": 67700.34,
-        "liquidado": 67700.34,
+        "qtd": 33,
+        "empenhado": 71768.5,
+        "liquidado": 71768.5,
         "pago": 59564.02,
-        "a_pagar": 8136.32
+        "a_pagar": 12204.48
       }
     },
     {
@@ -4058,11 +4153,11 @@
           "tipo": "mensalidade",
           "parcela": null,
           "empenhado": 1606.18,
-          "liquidado": 0.0,
+          "liquidado": 1606.18,
           "pago": 0.0,
-          "a_pagar": 0.0,
+          "a_pagar": 1606.18,
           "data_empenho": "18/11/2026",
-          "data_liquidacao": null,
+          "data_liquidacao": "24/11/2026",
           "data_pagamento": null,
           "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ENFERMAGEM - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
         },
@@ -4592,9 +4687,9 @@
       "resumo": {
         "qtd": 30,
         "empenhado": 41117.26,
-        "liquidado": 39511.08,
+        "liquidado": 41117.26,
         "pago": 36298.72,
-        "a_pagar": 3212.36
+        "a_pagar": 4818.54
       }
     },
     {
@@ -5201,6 +5296,24 @@
       "valor_mensal": "R$ 7.289,49",
       "mensalidades": [
         {
+          "empenho": "6110",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 7289.49,
+          "liquidado": 7289.49,
+          "pago": 0.0,
+          "a_pagar": 7289.49,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - MEDICINA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4188",
           "ano": "2026",
           "mes_referencia": "2026-06",
@@ -5760,11 +5873,11 @@
         }
       ],
       "resumo": {
-        "qtd": 31,
-        "empenhado": 230477.8,
-        "liquidado": 230477.8,
+        "qtd": 32,
+        "empenhado": 237767.29,
+        "liquidado": 237767.29,
         "pago": 201319.84,
-        "a_pagar": 29157.96
+        "a_pagar": 36447.45
       }
     },
     {
@@ -7736,42 +7849,6 @@
       "valor_mensal": "R$ 1.280,21",
       "mensalidades": [
         {
-          "empenho": "6086",
-          "ano": "2026",
-          "mes_referencia": "2026-05",
-          "meses": [
-            "2026-05"
-          ],
-          "tipo": "mensalidade",
-          "parcela": null,
-          "empenhado": 1238.61,
-          "liquidado": 0.0,
-          "pago": 0.0,
-          "a_pagar": 0.0,
-          "data_empenho": "18/11/2026",
-          "data_liquidacao": null,
-          "data_pagamento": null,
-          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE MAIO DE 2026."
-        },
-        {
-          "empenho": "6085",
-          "ano": "2026",
-          "mes_referencia": "2026-04",
-          "meses": [
-            "2026-04"
-          ],
-          "tipo": "mensalidade",
-          "parcela": null,
-          "empenhado": 1238.61,
-          "liquidado": 0.0,
-          "pago": 0.0,
-          "a_pagar": 0.0,
-          "data_empenho": "18/11/2026",
-          "data_liquidacao": null,
-          "data_pagamento": null,
-          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE ABRIL DE 2026."
-        },
-        {
           "empenho": "4725",
           "ano": "2026",
           "mes_referencia": "2025-12",
@@ -8296,8 +8373,8 @@
         }
       ],
       "resumo": {
-        "qtd": 31,
-        "empenhado": 34153.78,
+        "qtd": 29,
+        "empenhado": 31676.56,
         "liquidado": 31676.56,
         "pago": 30437.95,
         "a_pagar": 1238.61
@@ -15496,6 +15573,24 @@
       "valor_mensal": "R$ 498,32",
       "mensalidades": [
         {
+          "empenho": "6092",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 498.32,
+          "liquidado": 498.32,
+          "pago": 0.0,
+          "a_pagar": 498.32,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "23/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - EDUCAÇÃO FÍSICA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4175",
           "ano": "2026",
           "mes_referencia": "2026-06",
@@ -16055,11 +16150,11 @@
         }
       ],
       "resumo": {
-        "qtd": 31,
-        "empenhado": 14222.04,
-        "liquidado": 14222.04,
+        "qtd": 32,
+        "empenhado": 14720.36,
+        "liquidado": 14720.36,
         "pago": 12727.08,
-        "a_pagar": 1494.96
+        "a_pagar": 1993.28
       }
     },
     {
@@ -18019,6 +18114,24 @@
       "valor_mensal": "R$ 403,70",
       "mensalidades": [
         {
+          "empenho": "6211",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 320.2,
+          "liquidado": 0.0,
+          "pago": 0.0,
+          "a_pagar": 0.0,
+          "data_empenho": "25/11/2026",
+          "data_liquidacao": null,
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ENFERMAGEM - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4799",
           "ano": "2026",
           "mes_referencia": "2026-05",
@@ -18563,8 +18676,8 @@
         }
       ],
       "resumo": {
-        "qtd": 30,
-        "empenhado": 15109.46,
+        "qtd": 31,
+        "empenhado": 15429.66,
         "liquidado": 15109.46,
         "pago": 13843.02,
         "a_pagar": 1266.44
@@ -26994,6 +27107,24 @@
       "valor_mensal": "R$ 904,71",
       "mensalidades": [
         {
+          "empenho": "6113",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 904.71,
+          "liquidado": 904.71,
+          "pago": 0.0,
+          "a_pagar": 904.71,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - DIREITO - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4428",
           "ano": "2026",
           "mes_referencia": "2026-05",
@@ -27517,11 +27648,11 @@
         }
       ],
       "resumo": {
-        "qtd": 29,
-        "empenhado": 26110.16,
-        "liquidado": 26110.16,
+        "qtd": 30,
+        "empenhado": 27014.87,
+        "liquidado": 27014.87,
         "pago": 21586.61,
-        "a_pagar": 4523.55
+        "a_pagar": 5428.26
       }
     },
     {
@@ -30443,6 +30574,24 @@
       "valor_mensal": "R$ 1.060,53",
       "mensalidades": [
         {
+          "empenho": "6134",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 1188.28,
+          "liquidado": 1188.28,
+          "pago": 0.0,
+          "a_pagar": 1188.28,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "25/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - PSICOLOGIA. CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4343",
           "ano": "2026",
           "mes_referencia": "2026-05",
@@ -31003,11 +31152,11 @@
         }
       ],
       "resumo": {
-        "qtd": 31,
-        "empenhado": 38023.71,
-        "liquidado": 38023.71,
+        "qtd": 32,
+        "empenhado": 39211.99,
+        "liquidado": 39211.99,
         "pago": 33831.35,
-        "a_pagar": 4192.36
+        "a_pagar": 5380.64
       }
     },
     {
@@ -31018,6 +31167,24 @@
       "percentual": "90",
       "valor_mensal": "R$ 874,98",
       "mensalidades": [
+        {
+          "empenho": "6101",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 1296.27,
+          "liquidado": 1296.27,
+          "pago": 0.0,
+          "a_pagar": 1296.27,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "23/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ENFERMAGEM - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
         {
           "empenho": "4472",
           "ano": "2026",
@@ -31594,11 +31761,11 @@
         }
       ],
       "resumo": {
-        "qtd": 31,
-        "empenhado": 25910.17,
-        "liquidado": 25910.17,
+        "qtd": 32,
+        "empenhado": 27206.44,
+        "liquidado": 27206.44,
         "pago": 20660.29,
-        "a_pagar": 5249.88
+        "a_pagar": 6546.15
       }
     },
     {
@@ -34403,6 +34570,24 @@
       "valor_mensal": "R$ 2.141,53",
       "mensalidades": [
         {
+          "empenho": "6093",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 1873.84,
+          "liquidado": 1873.84,
+          "pago": 0.0,
+          "a_pagar": 1873.84,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ENFERMAGEM - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "3921",
           "ano": "2026",
           "mes_referencia": "2026-06",
@@ -34981,11 +35166,11 @@
         }
       ],
       "resumo": {
-        "qtd": 32,
-        "empenhado": 40249.45,
-        "liquidado": 40249.45,
+        "qtd": 33,
+        "empenhado": 42123.29,
+        "liquidado": 42123.29,
         "pago": 32753.97,
-        "a_pagar": 7495.48
+        "a_pagar": 9369.32
       }
     },
     {
@@ -34996,6 +35181,96 @@
       "percentual": "100",
       "valor_mensal": "R$ 376,17",
       "mensalidades": [
+        {
+          "empenho": "6131",
+          "ano": "2026",
+          "mes_referencia": "2026-06",
+          "meses": [
+            "2026-06"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 432.6,
+          "liquidado": 432.6,
+          "pago": 0.0,
+          "a_pagar": 432.6,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "25/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR. CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JUNHO DE 2026."
+        },
+        {
+          "empenho": "6130",
+          "ano": "2026",
+          "mes_referencia": "2026-05",
+          "meses": [
+            "2026-05"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 432.6,
+          "liquidado": 0.0,
+          "pago": 0.0,
+          "a_pagar": 0.0,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": null,
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR. CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE MAIO DE 2026."
+        },
+        {
+          "empenho": "6128",
+          "ano": "2026",
+          "mes_referencia": "2026-04",
+          "meses": [
+            "2026-04"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 432.6,
+          "liquidado": 432.6,
+          "pago": 0.0,
+          "a_pagar": 432.6,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "25/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ADMINISTRAÇÃO. CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE ABRIL DE 2026."
+        },
+        {
+          "empenho": "6124",
+          "ano": "2026",
+          "mes_referencia": "2026-03",
+          "meses": [
+            "2026-03"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 432.6,
+          "liquidado": 432.6,
+          "pago": 0.0,
+          "a_pagar": 432.6,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ADMINISTRAÇÃO - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE MARÇO DE 2026."
+        },
+        {
+          "empenho": "6114",
+          "ano": "2026",
+          "mes_referencia": "2026-02",
+          "meses": [
+            "2026-02"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 432.6,
+          "liquidado": 432.6,
+          "pago": 0.0,
+          "a_pagar": 432.6,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ADMINISTRAÇÃO - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE FEVEREIRO DE 2026."
+        },
         {
           "empenho": "5601",
           "ano": "2026",
@@ -35502,11 +35777,11 @@
         }
       ],
       "resumo": {
-        "qtd": 28,
-        "empenhado": 8578.41,
-        "liquidado": 8578.41,
+        "qtd": 33,
+        "empenhado": 10741.41,
+        "liquidado": 10308.81,
         "pago": 7555.22,
-        "a_pagar": 1023.19
+        "a_pagar": 2753.59
       }
     },
     {
@@ -38212,6 +38487,42 @@
       "valor_mensal": "R$ 10.845,00",
       "mensalidades": [
         {
+          "empenho": "6210",
+          "ano": "2026",
+          "mes_referencia": "2026-08",
+          "meses": [
+            "2026-08"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 10845.0,
+          "liquidado": 0.0,
+          "pago": 0.0,
+          "a_pagar": 0.0,
+          "data_empenho": "25/11/2026",
+          "data_liquidacao": null,
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - MEDICINA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE AGOSTO DE 2026."
+        },
+        {
+          "empenho": "6132",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 11659.0,
+          "liquidado": 11659.0,
+          "pago": 0.0,
+          "a_pagar": 11659.0,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "25/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR. CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4191",
           "ano": "2026",
           "mes_referencia": "2026-06",
@@ -38808,11 +39119,11 @@
         }
       ],
       "resumo": {
-        "qtd": 33,
-        "empenhado": 347587.0,
-        "liquidado": 347587.0,
+        "qtd": 35,
+        "empenhado": 370091.0,
+        "liquidado": 359246.0,
         "pago": 304207.0,
-        "a_pagar": 43380.0
+        "a_pagar": 55039.0
       }
     },
     {
@@ -39942,6 +40253,24 @@
       "valor_mensal": "R$ 489,40",
       "mensalidades": [
         {
+          "empenho": "6094",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 489.4,
+          "liquidado": 489.4,
+          "pago": 0.0,
+          "a_pagar": 489.4,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "23/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - BIOMEDICINA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4461",
           "ano": "2026",
           "mes_referencia": "2026-06",
@@ -40504,11 +40833,11 @@
         }
       ],
       "resumo": {
-        "qtd": 31,
-        "empenhado": 17525.28,
-        "liquidado": 17525.28,
+        "qtd": 32,
+        "empenhado": 18014.68,
+        "liquidado": 18014.68,
         "pago": 13435.98,
-        "a_pagar": 4089.3
+        "a_pagar": 4578.7
       }
     },
     {
@@ -41041,6 +41370,24 @@
       "valor_mensal": "R$ 170,60",
       "mensalidades": [
         {
+          "empenho": "6108",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 170.6,
+          "liquidado": 170.6,
+          "pago": 0.0,
+          "a_pagar": 170.6,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - PEDAGOGIA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4463",
           "ano": "2026",
           "mes_referencia": "2026-05",
@@ -41546,11 +41893,11 @@
         }
       ],
       "resumo": {
-        "qtd": 28,
-        "empenhado": 4120.26,
-        "liquidado": 4120.26,
+        "qtd": 29,
+        "empenhado": 4290.86,
+        "liquidado": 4290.86,
         "pago": 3608.46,
-        "a_pagar": 511.8
+        "a_pagar": 682.4
       }
     },
     {
@@ -42600,6 +42947,24 @@
       "valor_mensal": "R$ 9.000,00",
       "mensalidades": [
         {
+          "empenho": "6096",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 10000.0,
+          "liquidado": 10000.0,
+          "pago": 0.0,
+          "a_pagar": 10000.0,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - MEDICINA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4241",
           "ano": "2026",
           "mes_referencia": "2026-06",
@@ -43195,11 +43560,11 @@
         }
       ],
       "resumo": {
-        "qtd": 33,
-        "empenhado": 298680.0,
-        "liquidado": 298680.0,
+        "qtd": 34,
+        "empenhado": 308680.0,
+        "liquidado": 308680.0,
         "pago": 253680.0,
-        "a_pagar": 45000.0
+        "a_pagar": 55000.0
       }
     },
     {
@@ -43211,6 +43576,24 @@
       "valor_mensal": "R$ 1.238,61",
       "mensalidades": [
         {
+          "empenho": "6212",
+          "ano": "2026",
+          "mes_referencia": "2026-08",
+          "meses": [
+            "2026-08"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 1238.61,
+          "liquidado": 0.0,
+          "pago": 0.0,
+          "a_pagar": 0.0,
+          "data_empenho": "25/11/2026",
+          "data_liquidacao": null,
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ENFERMAGEM - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE AGOSTO DE 2026."
+        },
+        {
           "empenho": "6077",
           "ano": "2026",
           "mes_referencia": "2026-07",
@@ -43220,11 +43603,11 @@
           "tipo": "mensalidade",
           "parcela": null,
           "empenhado": 1238.61,
-          "liquidado": 0.0,
+          "liquidado": 1238.61,
           "pago": 0.0,
-          "a_pagar": 0.0,
+          "a_pagar": 1238.61,
           "data_empenho": "18/11/2026",
-          "data_liquidacao": null,
+          "data_liquidacao": "23/11/2026",
           "data_pagamento": null,
           "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ENFERMAGEM - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
         },
@@ -43825,11 +44208,11 @@
         }
       ],
       "resumo": {
-        "qtd": 34,
-        "empenhado": 40558.24,
-        "liquidado": 39319.63,
+        "qtd": 35,
+        "empenhado": 41796.85,
+        "liquidado": 40558.24,
         "pago": 34365.19,
-        "a_pagar": 4954.44
+        "a_pagar": 6193.05
       }
     },
     {
@@ -46199,6 +46582,24 @@
       "valor_mensal": "R$ 2.579,15",
       "mensalidades": [
         {
+          "empenho": "6214",
+          "ano": "2026",
+          "mes_referencia": "2026-08",
+          "meses": [
+            "2026-08"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 1393.62,
+          "liquidado": 0.0,
+          "pago": 0.0,
+          "a_pagar": 0.0,
+          "data_empenho": "25/11/2026",
+          "data_liquidacao": null,
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE AGOSTO DE 2026."
+        },
+        {
           "empenho": "3019",
           "ano": "2026",
           "mes_referencia": "2026-01",
@@ -46723,8 +47124,8 @@
         }
       ],
       "resumo": {
-        "qtd": 29,
-        "empenhado": 54228.82,
+        "qtd": 30,
+        "empenhado": 55622.44,
         "liquidado": 54228.82,
         "pago": 49867.59,
         "a_pagar": 4361.23
@@ -46738,6 +47139,24 @@
       "percentual": "100",
       "valor_mensal": "R$ 2.152,46",
       "mensalidades": [
+        {
+          "empenho": "6213",
+          "ano": "2026",
+          "mes_referencia": "2026-08",
+          "meses": [
+            "2026-08"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 2260.09,
+          "liquidado": 0.0,
+          "pago": 0.0,
+          "a_pagar": 0.0,
+          "data_empenho": "25/11/2026",
+          "data_liquidacao": null,
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - ODONTOLOGIA - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE AGOSTO DE 2026."
+        },
         {
           "empenho": "5829",
           "ano": "2026",
@@ -47280,8 +47699,8 @@
         }
       ],
       "resumo": {
-        "qtd": 30,
-        "empenhado": 59171.66,
+        "qtd": 31,
+        "empenhado": 61431.75,
         "liquidado": 59171.66,
         "pago": 50238.93,
         "a_pagar": 8932.73
@@ -49025,6 +49444,24 @@
       "valor_mensal": "R$ 2.425,34",
       "mensalidades": [
         {
+          "empenho": "6123",
+          "ano": "2026",
+          "mes_referencia": "2026-07",
+          "meses": [
+            "2026-07"
+          ],
+          "tipo": "mensalidade",
+          "parcela": null,
+          "empenhado": 2425.34,
+          "liquidado": 2425.34,
+          "pago": 0.0,
+          "a_pagar": 2425.34,
+          "data_empenho": "18/11/2026",
+          "data_liquidacao": "24/11/2026",
+          "data_pagamento": null,
+          "descricao": "VALOR REF. AO RESSARCIMENTO DE MENSALIDADES PAGAS DE BOLSAS DE ESTUDO ENSINO SUPERIOR - NUTRIÇÃO - CONFORME LEI MUNICIPAL Nº 2042 DE 20 DE MAIO DE 2021,RELATIVO AO PAGAMENTO DA MENSALIDADE DO MÊS DE JULHO DE 2026."
+        },
+        {
           "empenho": "4180",
           "ano": "2026",
           "mes_referencia": "2026-06",
@@ -49584,11 +50021,11 @@
         }
       ],
       "resumo": {
-        "qtd": 31,
-        "empenhado": 54747.95,
-        "liquidado": 54747.95,
+        "qtd": 32,
+        "empenhado": 57173.29,
+        "liquidado": 57173.29,
         "pago": 45267.06,
-        "a_pagar": 9480.89
+        "a_pagar": 11906.23
       }
     },
     {
